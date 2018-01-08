@@ -3,11 +3,11 @@ This has been tested on Fedora 27, but for other distribution it's not really mu
 #### Create the Virtual Environment and Installing Redis ####
 
 1. Run the following commands in Terminal:
-    1. Install Virtual Environment: `pip install virtualenv`
-    2. Change to the directory you want install Bamf. For example, if you want to install this in your Documents folder: `cd ~/Documents/`
-    3. Create your virtual environment: `virtualenv -p python3 virt`
-    4. Activate virtual environment: `source virt/bin/activate`
-    5. Install redis: `sudo dnf install redis`
+    1. Install redis: `sudo dnf install redis`
+    2. Install Virtual Environment: `pip install virtualenv`
+    3. Change to the directory you want install Bamf. For example, if you want to install this in your Documents folder: `cd ~/Documents/`
+    4. Create your virtual environment: `virtualenv -p python3 virt`
+    5. Activate virtual environment: `source virt/bin/activate`
 
 #### Install Bamf ####
 
