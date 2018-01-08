@@ -16,16 +16,17 @@ This has been tested on Fedora 27, but for other distribution it's not really mu
 3. Run the following commands in Terminal:
     1. Change into the tenmaserver directory: `cd ~/Documents/virt/bamf`
     2. Install dependencies: `pip install -r requirements.txt`
-    3. Generate a secret key (for Django security): `python manage.py generatesecretkey`
-    4. Create your database: `python manage.py migrate`
-    5. Create your admin user: `python manage.py createsuperuser`
-    4. Open a second terminal window and run the following commands:
-    1. Change into the `virt` directory: `cd ~/Documents/virt`
-    2. Activate virtual environment: `source virt/bin/activate`
-    3. Change into the `bamf` directory: `cd ~/Documents/virt/bamf`
-    4. Start the redis server: `sudo systemctl start redis`
-    4. Start up huey for task management: `python manage run_huey`
-    5. Keep redis & huey running!
+    3. Install django-solo from git: `pip install -e git+https://github.com/lazybird/django-solo.git@4ba01cd66f1c4b1886cec0bdf81887954254ef15#egg=django-solo`
+    4. Generate a secret key (for Django security): `python manage.py generatesecretkey`
+    5. Create your database: `python manage.py migrate`
+    6. Create your admin user: `python manage.py createsuperuser`
+    7. Open a second terminal window and run the following commands:
+    8. Change into the `virt` directory: `cd ~/Documents/virt`
+    9. Activate virtual environment: `source virt/bin/activate`
+    10. Change into the `bamf` directory: `cd ~/Documents/virt/bamf`
+    11. Start the redis server: `sudo systemctl start redis`
+    12. Start up huey for task management: `python manage run_huey`
+    13. Keep redis & huey running!
     
 #### Get Running! ####
 
