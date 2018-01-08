@@ -30,7 +30,7 @@ This has been tested on Fedora 27, but for other distribution it's not really mu
     
 #### Get Running! ####
 
-1. Start your local server: `python manage.py runserver [YOUR IP ADDRESS]:8000`
-    * For example: `python manage.py runserver 192.168.1.30:8000`
+1. Start your local server: `python manage.py runserver`
+    * For example: `python manage.py runserver`
 1. In your browser, go to `http://[YOUR IP ADDRESS]:8000`
     * For example: `http://192.168.1.30:8000` 
