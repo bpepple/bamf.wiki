@@ -1,4 +1,4 @@
-This has been tested on Fedora 27, but for other distribution it's not really must different other than using your distribution package management system, instead of `dnf` when installing redis.
+This has been tested on Fedora 27, but for other distribution it's not really must different other than using your distributions package management system, instead of `dnf` when installing redis.
 
 #### Create the Virtual Environment and Installing Redis ####
 
