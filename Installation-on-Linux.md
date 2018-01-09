@@ -14,7 +14,7 @@ This has been tested on Fedora 27, but for other distribution it's not really mu
 1. Download the repository, unarchive it, and rename it to `bamf`.
 2. Copy `bamf` to the `virt` directory.
 3. Run the following commands in Terminal:
-    1. Change into the tenmaserver directory: `cd ~/Documents/virt/bamf`
+    1. Change into the bamf directory: `cd ~/Documents/virt/bamf`
     2. Install dependencies: `pip install -r requirements.txt`
     3. Install django-solo from git: `pip install -e git+https://github.com/lazybird/django-solo.git@4ba01cd66f1c4b1886cec0bdf81887954254ef15#egg=django-solo`
     4. Generate a secret key (for Django security): `python manage.py generatesecretkey`
