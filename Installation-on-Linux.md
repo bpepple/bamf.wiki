@@ -1,6 +1,6 @@
 This has been tested on Fedora 27, but for other distribution it's not really much different other than using your distributions package management system, instead of `dnf` when installing redis. **Note**: While this is still in the early stages of development, these instructions will be for using it with Django's built-in server instead of a proper production installation.
 
-#### Create the Virtual Environment and Installing Redis ####
+#### Create the Virtual Environment and Install Redis ####
 
 1. Run the following commands in Terminal:
     1. Install redis: `sudo dnf install redis`
