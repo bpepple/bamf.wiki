@@ -45,7 +45,7 @@ This has been tested on Fedora 27, but for other distribution it's not really mu
     9. Activate virtual environment: `source virt/bin/activate`
     10. Change into the `bamf` directory: `cd ~/Documents/virt/bamf`
     11. Start the redis server: `sudo systemctl start redis`
-    12. Start up huey for task management: `python manage run_huey`
+    12. Start up huey for task management: `python manage.py run_huey`
     13. Keep redis & huey running!
     
 #### Get Running! ####
