@@ -1,4 +1,4 @@
-This has been tested on Fedora 27, but for other distribution it's not really much different other than using your distributions package management system, instead of `dnf` when installing redis. **Note**: While this is still in the early stages of development, these instructions will be for using it with Django's built-in server instead of a proper production installation.
+This has been tested on Fedora 27, but for other distribution it's not really much different other than using your distributions package management system, instead of `dnf` when installing postgresql and redis. **Note**: While this is still in the early stages of development, these instructions will be for using it with Django's built-in server instead of a proper production installation.
 
 #### Install Postgresql and Redis ####
 
