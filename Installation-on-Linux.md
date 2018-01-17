@@ -35,8 +35,7 @@ This has been tested on Fedora 27, but for other distribution it's not really mu
 3. Run the following commands in Terminal:
     1. Change into the bamf directory: `cd ~/Documents/virt/bamf`
     2. Install dependencies: `pip install -r requirements.txt`
-    3. Install django-solo from git: `pip install -e git+https://github.com/lazybird/django-solo.git@4ba01cd66f1c4b1886cec0bdf81887954254ef15#egg=django-solo`
-    4. Edit bamf/settings.py, and find the `DATABASES` section and edit the values for the `NAME`, `USER`, `PASSWORD`, with the information from when you set-up the postgresql database in Section 1.
+    3. Edit bamf/settings.py, and find the `DATABASES` section and edit the values for the `NAME`, `USER`, `PASSWORD`, with the information from when you set-up the postgresql database in Section 1.
     4. Generate a secret key (for Django security): `python manage.py generatesecretkey`
     5. Create your database: `python manage.py migrate`
     6. Create your admin user: `python manage.py createsuperuser`
