@@ -4,20 +4,19 @@ This has been tested on Fedora 27, but for other distribution it's not really mu
 
 1. Run the following commands in Terminal:
     1. Install redis: `sudo dnf install postgresql-server postgresql-contrib redis `
-    2. Create the password for the postgres user: `sudo passwd postgres`
-    3. Change to the postgres user: `sudo su - postgres`
-    4. Initialize postgresql: `sudo postgresql-setup --initdb --unit postgresql`
-    5. Start postgresql: `sudo systemctl start postgresql`
-    6. Log into a Postgres session by typing: `psql`
-    7. Create a database for our Django project (substitute something more descriptive than 'myproject'): `CREATE DATABASE myproject;`
-    8. Create a database user which we will use to connect to and interact with the database: `CREATE USER myprojectuser WITH PASSWORD 'password';`
-    9. We are setting the default encoding to UTF-8, which Django expects. We are also setting the default transaction isolation scheme to "read committed", which blocks reads from uncommitted transactions. Lastly, we are setting the timezone. By default, our Django projects will be set to use UTC:
+    2. Change to the postgres user: `sudo su - postgres`
+    3. Initialize postgresql: `sudo postgresql-setup --initdb --unit postgresql`
+    4. Start postgresql: `sudo systemctl start postgresql`
+    5. Log into a Postgres session by typing: `psql`
+    6. Create a database for our Django project (substitute something more descriptive than 'myproject'): `CREATE DATABASE myproject;`
+    7. Create a database user which we will use to connect to and interact with the database: `CREATE USER myprojectuser WITH PASSWORD 'password';`
+    8. We are setting the default encoding to UTF-8, which Django expects. We are also setting the default transaction isolation scheme to "read committed", which blocks reads from uncommitted transactions. Lastly, we are setting the timezone. By default, our Django projects will be set to use UTC:
         * `ALTER ROLE myprojectuser SET client_encoding TO 'utf8';`
         * `ALTER ROLE myprojectuser SET default_transaction_isolation TO 'read committed';`
         * `ALTER ROLE myprojectuser SET timezone TO 'UTC';`
-    10. Give our database user access rights to the database we created: `GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;`
-    11. Exit the SQL prompt to get back to the postgres user's shell session: `\q`
-    12. Exit out of the postgres user's shell session to get back to your regular user's shell session: `exit`
+    9. Give our database user access rights to the database we created: `GRANT ALL PRIVILEGES ON DATABASE myproject TO myprojectuser;`
+    10. Exit the SQL prompt to get back to the postgres user's shell session: `\q`
+    11. Exit out of the postgres user's shell session to get back to your regular user's shell session: `exit`
 
 
 #### Create the Virtual Environment ####
