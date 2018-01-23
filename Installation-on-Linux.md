@@ -3,7 +3,7 @@ This has been tested on Fedora 27, but for other distribution it's not really mu
 #### Install Postgresql and Redis ####
 
 1. Run the following commands in Terminal:
-    1. Install redis: `sudo dnf install postgresql-server postgresql-contrib redis `
+    1. Install redis and postgresql: `sudo dnf install postgresql-server postgresql-contrib redis `
     2. Change to the postgres user: `sudo su - postgres`
     3. Initialize postgresql: `sudo postgresql-setup --initdb --unit postgresql`
     4. Start postgresql: `sudo systemctl start postgresql`
