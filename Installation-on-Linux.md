@@ -6,9 +6,9 @@ This has been tested on Fedora 27, but for other distribution it's not really mu
 
 1. Run the following commands in Terminal:
     1. Install redis and postgresql: `sudo dnf install postgresql-server postgresql-contrib redis `
-    2. Change to the postgres user: `sudo su - postgres`
-    3. Initialize postgresql: `sudo postgresql-setup --initdb --unit postgresql`
-    4. Start postgresql: `sudo systemctl start postgresql`
+    2. Initialize postgresql: `sudo postgresql-setup --initdb --unit postgresql` **Note:** If you're using Ubuntu, you can skip this step.
+    3. Start postgresql: `sudo systemctl start postgresql`
+    4. Change to the postgres user: `sudo su - postgres`
     5. Log into a Postgres session by typing: `psql`
     6. Create a database for our Django project (substitute something more descriptive than 'myproject'): `CREATE DATABASE myproject;`
     7. Create a database user which we will use to connect to and interact with the database: `CREATE USER myprojectuser WITH PASSWORD 'password';`
