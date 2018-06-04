@@ -1,6 +1,6 @@
 This has been tested on Fedora 27, but for other distribution it's not really much different other than using your distributions package management system instead of `dnf` when installing postgresql and redis. **Note**: While this is still in the early stages of development, these instructions will be for using it with Django's built-in server instead of a proper production installation.
 
-**Note**: If you want to set-up a production instance of Bamf, you can use these [instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04). The only thing you would need to add to it, would be systemd'ing your huey instance.
+**Note**: If you want to set-up a production instance of Bamf, you can use these [instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04). The only thing you would need to do different is git clone bamf instead of creating a new django project, and systemd'ing your huey instance.
 
 #### Install Postgresql and Redis ####
 
